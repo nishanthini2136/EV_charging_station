@@ -143,9 +143,6 @@ The frontend will start on `http://localhost:3000`
 - `GET /api/stations` - Get all charging stations
 - `GET /api/stations/:id` - Get a specific station
 
-### Health
-- `GET /api/health` - Health check endpoint
-
 ## Features
 
 - **User Authentication**: Secure signup and login with JWT tokens
@@ -185,26 +182,3 @@ The frontend will start on `http://localhost:3000`
 - timeSlot: String
 - status: String (pending/confirmed/cancelled)
 
-## Troubleshooting
-
-### Common Issues
-
-1. **MongoDB Connection Error**
-   - Verify your MongoDB URI is correct
-   - Check if your IP is whitelisted in MongoDB Atlas
-
-2. **CORS Errors**
-   - Ensure the backend CORS is configured to allow frontend origin
-   - The proxy in frontend package.json should match backend port
-
-3. **JWT Token Issues**
-   - Ensure JWT_SECRET is set in .env
-   - Check token expiration time
-
-## License
-
-This project is licensed under the MIT License.
-
-## Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
